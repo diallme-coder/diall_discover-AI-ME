@@ -110,7 +110,7 @@
       ] },
     { id: 'closing', title: 'Closing and footer', color: '#08122F', fields: [
         text('closing.navLabel', 'Menu label', 20), text('closing.title', 'Title', 100), area('closing.message', 'Message', 400),
-        text('closing.shareLabel', '"Share" button', 30), text('closing.copyLabel', '"Copy link" button', 30), text('closing.linkedinLabel', '"LinkedIn" button', 30),
+        text('closing.shareLabel', '"Share" button', 30), text('closing.copyLabel', '"Copy link" button', 30), text('closing.linkedinLabel', '"LinkedIn" button', 30), text('closing.adminLabel', '"Admin" button', 20),
         area('footer.note', 'Footer note', 200)
       ] },
     { id: 'links', title: 'Profile links', color: '#FF8A00', fields: [
