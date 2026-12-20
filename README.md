@@ -5,16 +5,46 @@ A personal year-in-review website: academic growth, the AI CYBER 450 concept, a 
 Plain HTML, CSS and JavaScript. No build step, no accounts, no forms, and no personal data collected from visitors.
 
 ```
-index.html          page content (edit your story here)
+index.html          page layout (and backup copy of the text)
+content.json        all the editable text and links
+admin.html          admin page for editing the site (plus admin.css, admin.js)
 styles.css          colors, type, layout, animation
-script.js           interactions (flip card, reveal panels, menu, share)
+script.js           interactions, and loads content.json into the page
 images/             your photos, favicon and link-preview card
 PHOTO-GUIDE.md      which photo goes where, with captions and crops
 ```
 
+## Update the site with the admin page
+
+After publishing, open `https://diallme-coder.github.io/diall_discover-AI-ME/admin.html`.
+The admin page is not linked from the site, and search engines are asked not to list it.
+
+1. **Get a GitHub token** (once). On GitHub: profile picture, **Settings**, **Developer settings**,
+   **Personal access tokens**, **Fine-grained tokens**, **Generate new token**.
+   - Repository access: **Only select repositories**, then **diall_discover-AI-ME**
+   - Permissions: **Contents**, set to **Read and write**
+   - Expiration: 90 days is a good choice. Make a new one when it expires.
+2. **Connect.** Paste the token and select **Connect**. Tick "Keep me signed in" only on your own device.
+3. **Edit.** Open any section and change the text. The live preview shows your changes right away.
+   - Add or remove story paragraphs with **Add paragraph** and **Remove**.
+   - Change a photo with **Choose photo**. Photos are resized to 1600 px and their hidden details (like GPS location) are removed.
+   - Add your LinkedIn link in **Links**. Leave it empty to hide it.
+4. **Save and publish.** Your live site updates in about 1 to 2 minutes.
+
+Good to know:
+
+- Without a token you can still open the admin page and look around, but you can't save.
+- **Download backup** saves a copy of all your text to your computer.
+- **Discard changes** throws away unsaved edits and reloads the latest version from GitHub.
+- The "Concept in development" and "Business concept" labels can't be removed from the admin page, so the site always shows these ideas as concepts.
+- If a save says the site changed on GitHub, someone (or you, on another device) saved first. Download a backup, select **Discard changes**, and redo your edit.
+- Keep your token private. If it is ever exposed, delete it on GitHub under Fine-grained tokens and make a new one.
+
+You can also edit `content.json` directly on GitHub (open the file and select the pencil icon).
+
 ## Add your photos
 
-Drop photos into `images/` using these exact names. The page swaps each placeholder for the real photo on its own and changes the label from "Photo placeholder" to "Photo".
+The easiest way is the admin page's **Choose photo** button. Or drop photos into `images/` using these exact names. The page swaps each placeholder for the real photo on its own and changes the label from "Photo placeholder" to "Photo".
 
 | File | Section | Shape |
 |------|---------|-------|
@@ -23,17 +53,15 @@ Drop photos into `images/` using these exact names. The page swaps each placehol
 
 Keep each photo under about 500 KB so the page loads fast on phones. See `PHOTO-GUIDE.md` for captions and cropping.
 
-To change a caption, edit the `<figcaption>` text next to the photo in `index.html`.
+Change captions in the admin page.
 
 ## Edit your story
 
-Open `index.html` and change the paragraphs in each section. The Academic Growth paragraphs are a starting draft: rewrite them in your own words so every sentence is true to your year.
-
-To add your LinkedIn profile link, find the comment near "GitHub: diallme-coder" in `index.html` and replace `YOUR-PROFILE`.
+Use the admin page (above) or edit `content.json`. The Academic Growth paragraphs are a starting draft: rewrite them in your own words so every sentence is true to your year.
 
 ## Preview on your computer
 
-Double-click `index.html` to open it in your browser. Everything works offline except the web fonts.
+Double-click `index.html` to open it in your browser. It shows the text built into the page; your `content.json` edits and the admin preview only appear when the site runs from a web address. To test that on your computer, run `python3 -m http.server` in this folder and open http://localhost:8000.
 
 ## Publish with GitHub Pages (free)
 
@@ -69,6 +97,7 @@ Run this after every change:
 - [ ] Tap **Copy link**. "Link copied." appears.
 - [ ] Tap **Share my journey**. Your phone's share sheet opens (on a computer, the link is copied).
 - [ ] Tap **Post on LinkedIn**. LinkedIn opens with your link.
+- [ ] Open `admin.html`, connect, change one word, and select **Save and publish**. After 1 to 2 minutes, the live site shows the change.
 - [ ] On a computer, press **Tab** repeatedly. Every link and button gets a visible orange outline, and **Enter** or **Space** works on each button.
 
 ## Accuracy note

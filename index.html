@@ -52,7 +52,7 @@
     <section class="chapter hero" id="welcome" aria-labelledby="heroTitle">
       <div class="hero-grid">
         <div class="hero-copy">
-          <p class="hero-hello">Welcome to my year in review</p>
+          <p class="hero-hello" data-c="hero.hello">Welcome to my year in review</p>
           <h1 id="heroTitle" class="hero-name" aria-label="Mahmoud Diallo">
             <span class="name-line" aria-hidden="true">Mahmoud</span>
             <span class="name-line" aria-hidden="true">Diallo</span>
@@ -62,7 +62,7 @@
             <span class="year y-pink">2026</span>
             <span class="year y-blue">2026</span>
           </div>
-          <p class="hero-headline">2026: The Year I Turned Ideas Into Possibilities.</p>
+          <p class="hero-headline" data-c="hero.headline">2026: The Year I Turned Ideas Into Possibilities.</p>
           <a class="btn btn-light" href="#academic">Start the story</a>
         </div>
 
@@ -74,7 +74,7 @@
               <code>images/hero.jpg</code>
             </div>
           </div>
-          <figcaption><span class="tag">Photo placeholder</span> Mahmoud Diallo, 2026</figcaption>
+          <figcaption><span class="tag">Photo placeholder</span> <span data-c="hero.photoCaption">Mahmoud Diallo, 2026</span></figcaption>
         </figure>
       </div>
     </section>
@@ -89,10 +89,12 @@
       <div class="split">
         <div class="prose">
           <!-- Edit these paragraphs so they tell your own story in your own words. -->
-          <p class="lead">2026 was a year of learning on purpose.</p>
+          <p class="lead" data-c="academic.lead">2026 was a year of learning on purpose.</p>
+          <div data-c-list="academic.paragraphs">
           <p>As a student at SUNY Canton, I spent the fall in CYBR 450, Cybersecurity Body of Knowledge, studying how the field is organized through frameworks like the DHS Essential Body of Knowledge and the (ISC)² Common Body of Knowledge.</p>
           <p>Not every week was easy. Some topics took more than one reading, and some ideas only clicked after I tried to build something with them. I kept going, and I learned by doing: writing code, testing it, breaking it, and fixing it again.</p>
           <p>The biggest growth was not a single grade or assignment. It was learning how to stay with a hard problem until it made sense.</p>
+          </div>
         </div>
 
         <div class="academic-side">
@@ -104,19 +106,19 @@
                 <code>images/academic.jpg</code>
               </div>
             </div>
-            <figcaption><span class="tag">Photo placeholder</span> Studying, building, repeating</figcaption>
+            <figcaption><span class="tag">Photo placeholder</span> <span data-c="academic.photoCaption">Studying, building, repeating</span></figcaption>
           </figure>
 
           <div class="flip" id="lessonCard">
             <div class="flip-inner">
               <div class="flip-face flip-front">
                 <p class="flip-kicker">My biggest lesson of 2026</p>
-                <p class="flip-teaser">One idea changed how I study, build and plan.</p>
+                <p class="flip-teaser" data-c="academic.lessonTeaser">One idea changed how I study, build and plan.</p>
               </div>
               <div class="flip-face flip-back" aria-hidden="true">
                 <p class="flip-kicker">My biggest lesson of 2026</p>
                 <blockquote>
-                  <p>Determination is not a burst of motivation. It is coming back to the work one more time, especially when it is hard. And learning never finishes: every answer opens a better question.</p>
+                  <p data-c="academic.lessonText">Determination is not a burst of motivation. It is coming back to the work one more time, especially when it is hard. And learning never finishes: every answer opens a better question.</p>
                 </blockquote>
               </div>
             </div>
@@ -139,9 +141,11 @@
       <div class="split">
         <div class="prose">
           <p class="status-pill"><span class="dot" aria-hidden="true"></span>Concept in development</p>
-          <p class="lead">An idea for an AI-powered cybersecurity platform.</p>
+          <p class="lead" data-c="cyber.lead">An idea for an AI-powered cybersecurity platform.</p>
+          <div data-c-list="cyber.paragraphs">
           <p>Cybersecurity problems are often buried in logs, settings and long reports. AI CYBER 450 is my developing concept for a platform that uses AI to help people make sense of them, and to learn the field while they do.</p>
           <p>It is still a vision, not a finished product. Here is what I want it to do.</p>
+          </div>
 
           <button class="btn btn-glow" id="visionBtn" aria-expanded="false" aria-controls="visionPanel">
             <span class="btn-text">Discover My Vision</span>
@@ -151,16 +155,16 @@
             <div class="reveal-inner">
               <ul class="pillars">
                 <li>
-                  <h3>Study</h3>
-                  <p>Explain cybersecurity concepts clearly, across the domains of the field, so learners can build real understanding.</p>
+                  <h3 data-c="cyber.pillars.0.title">Study</h3>
+                  <p data-c="cyber.pillars.0.text">Explain cybersecurity concepts clearly, across the domains of the field, so learners can build real understanding.</p>
                 </li>
                 <li>
-                  <h3>Analyze</h3>
-                  <p>Break a security challenge into its parts: what happened, what is at risk, and which signals matter.</p>
+                  <h3 data-c="cyber.pillars.1.title">Analyze</h3>
+                  <p data-c="cyber.pillars.1.text">Break a security challenge into its parts: what happened, what is at risk, and which signals matter.</p>
                 </li>
                 <li>
-                  <h3>Help solve</h3>
-                  <p>Suggest clear next steps and explain the reasoning, so people can act with confidence and learn as they go.</p>
+                  <h3 data-c="cyber.pillars.2.title">Help solve</h3>
+                  <p data-c="cyber.pillars.2.text">Suggest clear next steps and explain the reasoning, so people can act with confidence and learn as they go.</p>
                 </li>
               </ul>
             </div>
@@ -188,8 +192,10 @@
       <div class="split">
         <div class="prose">
           <p class="status-pill pill-dark"><span class="dot" aria-hidden="true"></span>Business concept</p>
-          <p class="lead">Two everyday needs, one trusted place.</p>
+          <p class="lead" data-c="business.lead">Two everyday needs, one trusted place.</p>
+          <div data-c-list="business.paragraphs">
           <p>Tax season and shipping a package have something in common: people want them done right, quickly, by someone they trust. My business concept combines tax preparation and package shipping services under one roof, with technology that makes each visit simpler.</p>
+          </div>
 
           <div class="unlock" id="businessCard">
             <button class="unlock-btn" id="businessBtn" aria-expanded="false" aria-controls="businessPanel">
@@ -201,9 +207,9 @@
             <div class="reveal" id="businessPanel" role="region" aria-label="Business vision" hidden>
               <div class="reveal-inner">
                 <ol class="plans">
-                  <li><h3>A customer-friendly website</h3><p>Clear services, simple steps, and information customers can find on any phone.</p></li>
-                  <li><h3>Professional receipts</h3><p>Clean, accurate receipts for every service, so customers always have a record.</p></li>
-                  <li><h3>Efficient service management</h3><p>Organized tools for tracking appointments, tax files and shipments, so less time is spent waiting.</p></li>
+                  <li><h3 data-c="business.plans.0.title">A customer-friendly website</h3><p data-c="business.plans.0.text">Clear services, simple steps, and information customers can find on any phone.</p></li>
+                  <li><h3 data-c="business.plans.1.title">Professional receipts</h3><p data-c="business.plans.1.text">Clean, accurate receipts for every service, so customers always have a record.</p></li>
+                  <li><h3 data-c="business.plans.2.title">Efficient service management</h3><p data-c="business.plans.2.text">Organized tools for tracking appointments, tax files and shipments, so less time is spent waiting.</p></li>
                 </ol>
               </div>
             </div>
@@ -254,29 +260,29 @@
       </div>
 
       <div class="ahead-intro">
-        <p class="lead">Next year is about turning possibilities into progress. These are my goals.</p>
+        <p class="lead" data-c="ahead.lead">Next year is about turning possibilities into progress. These are my goals.</p>
       </div>
 
       <ul class="goals">
         <li class="goal g-edu">
           <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M4 18 24 9l20 9-20 9z"/><path d="M12 22v10c3 3 7 5 12 5s9-2 12-5V22"/></svg>
-          <h3>Education</h3>
-          <p>Keep growing in my cybersecurity studies and go deeper into the frameworks behind the field.</p>
+          <h3 data-c="ahead.goals.0.title">Education</h3>
+          <p data-c="ahead.goals.0.text">Keep growing in my cybersecurity studies and go deeper into the frameworks behind the field.</p>
         </li>
         <li class="goal g-cyber">
           <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 5 40 11v12c0 10-7 17-16 20C15 40 8 33 8 23V11z"/><path d="m17 24 5 5 9-10"/></svg>
-          <h3>Cybersecurity</h3>
-          <p>Build hands-on skills by practicing how to find, explain and fix real security problems.</p>
+          <h3 data-c="ahead.goals.1.title">Cybersecurity</h3>
+          <p data-c="ahead.goals.1.text">Build hands-on skills by practicing how to find, explain and fix real security problems.</p>
         </li>
         <li class="goal g-ai">
           <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="12" y="12" width="24" height="24" rx="4"/><path d="M18 4v8M30 4v8M18 36v8M30 36v8M4 18h8M4 30h8M36 18h8M36 30h8"/><circle cx="24" cy="24" r="4"/></svg>
-          <h3>Artificial intelligence</h3>
-          <p>Learn how to use AI responsibly and keep shaping the AI CYBER 450 concept.</p>
+          <h3 data-c="ahead.goals.2.title">Artificial intelligence</h3>
+          <p data-c="ahead.goals.2.text">Learn how to use AI responsibly and keep shaping the AI CYBER 450 concept.</p>
         </li>
         <li class="goal g-biz">
           <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 18h36l-3 24H9z"/><path d="M16 18v-4a8 8 0 0 1 16 0v4"/></svg>
-          <h3>Entrepreneurship</h3>
-          <p>Develop my tax preparation and shipping concept into a clear, workable plan.</p>
+          <h3 data-c="ahead.goals.3.title">Entrepreneurship</h3>
+          <p data-c="ahead.goals.3.text">Develop my tax preparation and shipping concept into a clear, workable plan.</p>
         </li>
       </ul>
 
@@ -290,8 +296,8 @@
     <!-- 6. CLOSING / SHARE -->
     <section class="chapter closing" id="share" aria-labelledby="shareTitle">
       <div class="closing-inner">
-        <h2 id="shareTitle" class="closing-title">Thank you for being part of my 2026.</h2>
-        <p class="closing-msg">Every big goal starts as an idea someone refuses to let go of. I am still learning, still building, and still dreaming bigger. If my story speaks to you, pass it on.</p>
+        <h2 id="shareTitle" class="closing-title" data-c="closing.title">Thank you for being part of my 2026.</h2>
+        <p class="closing-msg" data-c="closing.message">Every big goal starts as an idea someone refuses to let go of. I am still learning, still building, and still dreaming bigger. If my story speaks to you, pass it on.</p>
 
         <div class="share-row">
           <button class="btn btn-light" id="shareBtn" type="button">Share my journey</button>
@@ -301,8 +307,9 @@
         <p class="share-status" id="shareStatus" role="status" aria-live="polite"></p>
 
         <div class="connect">
-          <a href="https://github.com/diallme-coder" target="_blank" rel="noopener">GitHub: diallme-coder</a>
-          <!-- Add your LinkedIn profile: <a href="https://www.linkedin.com/in/YOUR-PROFILE" target="_blank" rel="noopener">LinkedIn</a> -->
+          <a href="https://github.com/diallme-coder" target="_blank" rel="noopener" data-c-href="links.github">GitHub</a>
+          <a href="#" target="_blank" rel="noopener" data-c-href="links.linkedin" hidden>LinkedIn</a>
+          <!-- Change these links in the admin page (admin.html) or in content.json. -->
         </div>
       </div>
 

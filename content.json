@@ -1,0 +1,58 @@
+{
+  "hero": {
+    "hello": "Welcome to my year in review",
+    "headline": "2026: The Year I Turned Ideas Into Possibilities.",
+    "photoCaption": "Mahmoud Diallo, 2026"
+  },
+  "academic": {
+    "lead": "2026 was a year of learning on purpose.",
+    "paragraphs": [
+      "As a student at SUNY Canton, I spent the fall in CYBR 450, Cybersecurity Body of Knowledge, studying how the field is organized through frameworks like the DHS Essential Body of Knowledge and the (ISC)² Common Body of Knowledge.",
+      "Not every week was easy. Some topics took more than one reading, and some ideas only clicked after I tried to build something with them. I kept going, and I learned by doing: writing code, testing it, breaking it, and fixing it again.",
+      "The biggest growth was not a single grade or assignment. It was learning how to stay with a hard problem until it made sense."
+    ],
+    "photoCaption": "Studying, building, repeating",
+    "lessonTeaser": "One idea changed how I study, build and plan.",
+    "lessonText": "Determination is not a burst of motivation. It is coming back to the work one more time, especially when it is hard. And learning never finishes: every answer opens a better question."
+  },
+  "cyber": {
+    "lead": "An idea for an AI-powered cybersecurity platform.",
+    "paragraphs": [
+      "Cybersecurity problems are often buried in logs, settings and long reports. AI CYBER 450 is my developing concept for a platform that uses AI to help people make sense of them, and to learn the field while they do.",
+      "It is still a vision, not a finished product. Here is what I want it to do."
+    ],
+    "pillars": [
+      { "title": "Study", "text": "Explain cybersecurity concepts clearly, across the domains of the field, so learners can build real understanding." },
+      { "title": "Analyze", "text": "Break a security challenge into its parts: what happened, what is at risk, and which signals matter." },
+      { "title": "Help solve", "text": "Suggest clear next steps and explain the reasoning, so people can act with confidence and learn as they go." }
+    ]
+  },
+  "business": {
+    "lead": "Two everyday needs, one trusted place.",
+    "paragraphs": [
+      "Tax season and shipping a package have something in common: people want them done right, quickly, by someone they trust. My business concept combines tax preparation and package shipping services under one roof, with technology that makes each visit simpler."
+    ],
+    "plans": [
+      { "title": "A customer-friendly website", "text": "Clear services, simple steps, and information customers can find on any phone." },
+      { "title": "Professional receipts", "text": "Clean, accurate receipts for every service, so customers always have a record." },
+      { "title": "Efficient service management", "text": "Organized tools for tracking appointments, tax files and shipments, so less time is spent waiting." }
+    ]
+  },
+  "ahead": {
+    "lead": "Next year is about turning possibilities into progress. These are my goals.",
+    "goals": [
+      { "title": "Education", "text": "Keep growing in my cybersecurity studies and go deeper into the frameworks behind the field." },
+      { "title": "Cybersecurity", "text": "Build hands-on skills by practicing how to find, explain and fix real security problems." },
+      { "title": "Artificial intelligence", "text": "Learn how to use AI responsibly and keep shaping the AI CYBER 450 concept." },
+      { "title": "Entrepreneurship", "text": "Develop my tax preparation and shipping concept into a clear, workable plan." }
+    ]
+  },
+  "closing": {
+    "title": "Thank you for being part of my 2026.",
+    "message": "Every big goal starts as an idea someone refuses to let go of. I am still learning, still building, and still dreaming bigger. If my story speaks to you, pass it on."
+  },
+  "links": {
+    "github": "https://github.com/diallme-coder",
+    "linkedin": ""
+  }
+}

@@ -6,6 +6,47 @@
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
   var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
 
+  /* ---------- Editable content (content.json, managed from admin.html) ---------- */
+  function getPath(obj, path) {
+    return path.split('.').reduce(function (o, k) { return o == null ? undefined : o[k]; }, obj);
+  }
+  function safeUrl(u) {
+    return typeof u === 'string' && /^https:\/\/[^\s"'<>]+$/i.test(u.trim()) ? u.trim() : '';
+  }
+  function applyContent(data) {
+    if (!data || typeof data !== 'object') return;
+    $$('[data-c]').forEach(function (el) {
+      var v = getPath(data, el.getAttribute('data-c'));
+      if (typeof v === 'string' && v.trim() !== '') el.textContent = v;
+    });
+    $$('[data-c-list]').forEach(function (box) {
+      var list = getPath(data, box.getAttribute('data-c-list'));
+      if (!Array.isArray(list)) return;
+      var items = list.filter(function (t) { return typeof t === 'string' && t.trim() !== ''; });
+      if (!items.length) return;
+      box.textContent = '';
+      items.forEach(function (t) {
+        var p = document.createElement('p');
+        p.textContent = t.trim();
+        box.appendChild(p);
+      });
+    });
+    $$('[data-c-href]').forEach(function (a) {
+      var url = safeUrl(getPath(data, a.getAttribute('data-c-href')));
+      if (url) { a.href = url; a.hidden = false; }
+      else if (a.getAttribute('data-c-href') !== 'links.github') { a.hidden = true; }
+    });
+  }
+  window.applyContent = applyContent; // used by the admin page's live preview
+
+  var isPreview = /[?&]preview\b/.test(window.location.search);
+  if (!isPreview && window.fetch && window.location.protocol !== 'file:') {
+    fetch('content.json', { cache: 'no-cache' })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(applyContent)
+      .catch(function () { /* keep the text already in the page */ });
+  }
+
   /* ---------- Animated name (letter by letter) ---------- */
   var delay = 0.15;
   $$('.name-line').forEach(function (line) {

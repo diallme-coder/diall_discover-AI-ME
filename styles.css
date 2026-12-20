@@ -499,7 +499,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .closing-msg { color: var(--ice); max-width: 36rem; margin: 0 auto 2.25rem; }
 .share-row { display: flex; flex-wrap: wrap; justify-content: center; gap: .9rem; }
 .share-status { min-height: 1.6em; margin-top: 1rem; font-weight: 700; color: var(--orange); }
-.connect { margin-top: 1.5rem; }
+.connect { margin-top: 1.5rem; display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem 1.5rem; }
+.connect a[hidden] { display: none; }
 .connect a { font-weight: 700; text-underline-offset: 4px; }
 
 .footer {
