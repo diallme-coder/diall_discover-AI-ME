@@ -3,7 +3,6 @@
 A personal year-in-review website: academic growth, the AI CYBER 450 concept, the ConakryGo rideshare project, SmartShare Classroom (diall_meet-board), and goals for 2027.
 
 **Live site:** https://dialldiscover-ai-me.vercel.app
-**Admin page:** https://dialldiscover-ai-me.vercel.app/admin.html
 
 Plain HTML, CSS and JavaScript. No build step, no accounts for visitors, no forms, and no personal data collected from visitors.
 
