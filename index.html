@@ -20,7 +20,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,500..800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
-  <script>document.documentElement.classList.add('js');</script>
+  <script>document.documentElement.classList.add('js','cl');</script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -29,7 +29,7 @@
   <header class="topbar" id="top">
     <a class="brand" href="#welcome" aria-label="Mahmoud Diallo, back to the start">
       <span class="brand-mark" aria-hidden="true">MD</span>
-      <span class="brand-name">Mahmoud Diallo</span>
+      <span class="brand-name" data-c="hero.fullName">Mahmoud Diallo</span>
     </a>
     <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="siteNav">
       <span class="menu-icon" aria-hidden="true"></span>
@@ -37,12 +37,12 @@
     </button>
     <nav id="siteNav" class="site-nav" aria-label="Chapters">
       <ol>
-        <li><a href="#academic">Academic</a></li>
-        <li><a href="#cyber">AI CYBER 450</a></li>
-        <li><a href="#conakrygo">ConakryGo</a></li>
-        <li><a href="#smartshare">SmartShare</a></li>
-        <li><a href="#ahead">2027</a></li>
-        <li><a href="#share">Share</a></li>
+        <li data-section="academic"><a href="#academic" data-c="academic.navLabel">Academic</a></li>
+        <li data-section="cyber"><a href="#cyber" data-c="cyber.navLabel">AI CYBER 450</a></li>
+        <li data-section="conakrygo"><a href="#conakrygo" data-c="conakrygo.navLabel">ConakryGo</a></li>
+        <li data-section="meetboard"><a href="#smartshare" data-c="meetboard.navLabel">SmartShare</a></li>
+        <li data-section="ahead"><a href="#ahead" data-c="ahead.navLabel">2027</a></li>
+        <li><a href="#share" data-c="closing.navLabel">Share</a></li>
       </ol>
     </nav>
   </header>
@@ -55,8 +55,8 @@
         <div class="hero-copy">
           <p class="hero-hello" data-c="hero.hello">Welcome to my year in review</p>
           <h1 id="heroTitle" class="hero-name" aria-label="Mahmoud Diallo">
-            <span class="name-line" aria-hidden="true">Mahmoud</span>
-            <span class="name-line" aria-hidden="true">Diallo</span>
+            <span class="name-line" aria-hidden="true" data-c="hero.firstName">Mahmoud</span>
+            <span class="name-line" aria-hidden="true" data-c="hero.lastName">Diallo</span>
           </h1>
           <div class="year-stack" aria-hidden="true">
             <span class="year y-orange">2026</span>
@@ -64,15 +64,15 @@
             <span class="year y-blue">2026</span>
           </div>
           <p class="hero-headline" data-c="hero.headline">2026: The Year I Turned Ideas Into Possibilities.</p>
-          <a class="btn btn-light" href="#academic">Start the story</a>
+          <a class="btn btn-light" href="#academic" id="startBtn" data-c="hero.button">Start the story</a>
         </div>
 
-        <figure class="photo-frame hero-photo" data-photo-src="images/hero.jpg" data-photo-alt="Portrait of Mahmoud Diallo">
+        <figure class="photo-frame hero-photo" data-c-photo="hero.photo">
           <div class="photo-slot">
             <div class="placeholder">
               <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="44" r="22"/><path d="M18 112c4-28 22-42 42-42s38 14 42 42"/></svg>
               <span>Your portrait goes here</span>
-              <code>images/hero.jpg</code>
+              <code>Add it in the admin page</code>
             </div>
           </div>
           <figcaption><span class="tag">Photo placeholder</span> <span data-c="hero.photoCaption">Mahmoud Diallo, 2026</span></figcaption>
@@ -81,10 +81,10 @@
     </section>
 
     <!-- 2. ACADEMIC GROWTH -->
-    <section class="chapter academic" id="academic" aria-labelledby="academicTitle">
+    <section class="chapter academic" id="academic" data-section="academic" aria-labelledby="academicTitle">
       <div class="chapter-head">
         <span class="chapter-no" aria-hidden="true">1</span>
-        <h2 id="academicTitle" class="chapter-title"><span>Academic</span> <span>growth</span></h2>
+        <h2 id="academicTitle" class="chapter-title" data-c-title="academic.title"><span>Academic</span> <span>growth</span></h2>
       </div>
 
       <div class="split">
@@ -99,12 +99,12 @@
         </div>
 
         <div class="academic-side">
-          <figure class="photo-frame photo-academic" data-photo-src="images/academic.jpg" data-photo-alt="Mahmoud Diallo during his studies in 2026">
+          <figure class="photo-frame photo-academic" data-c-photo="academic.photo">
             <div class="photo-slot">
               <div class="placeholder">
                 <svg viewBox="0 0 120 120" aria-hidden="true"><path d="M10 46 60 22l50 24-50 24z"/><path d="M30 56v26c8 8 18 12 30 12s22-4 30-12V56"/><path d="M110 46v30"/></svg>
                 <span>A photo from your studies</span>
-                <code>images/academic.jpg</code>
+                <code>Add it in the admin page</code>
               </div>
             </div>
             <figcaption><span class="tag">Photo placeholder</span> <span data-c="academic.photoCaption">Studying, building, repeating</span></figcaption>
@@ -113,18 +113,18 @@
           <div class="flip" id="lessonCard">
             <div class="flip-inner">
               <div class="flip-face flip-front">
-                <p class="flip-kicker">My biggest lesson of 2026</p>
+                <p class="flip-kicker" data-c="academic.lessonKicker">My biggest lesson of 2026</p>
                 <p class="flip-teaser" data-c="academic.lessonTeaser">One idea changed how I study, build and plan.</p>
               </div>
               <div class="flip-face flip-back" aria-hidden="true">
-                <p class="flip-kicker">My biggest lesson of 2026</p>
+                <p class="flip-kicker" data-c="academic.lessonKicker">My biggest lesson of 2026</p>
                 <blockquote>
                   <p data-c="academic.lessonText">Determination is not a burst of motivation. It is coming back to the work one more time, especially when it is hard. And learning never finishes: every answer opens a better question.</p>
                 </blockquote>
               </div>
             </div>
             <button class="btn btn-flip" id="lessonBtn" aria-expanded="false" aria-controls="lessonCard">
-              <span class="btn-text">Reveal my biggest lesson</span>
+              <span class="btn-text" data-c="academic.lessonButton">Reveal my biggest lesson</span><span class="btn-text-close">Flip back</span>
             </button>
           </div>
         </div>
@@ -132,11 +132,11 @@
     </section>
 
     <!-- 3. AI CYBER 450 -->
-    <section class="chapter cyber" id="cyber" aria-labelledby="cyberTitle">
+    <section class="chapter cyber" id="cyber" data-section="cyber" aria-labelledby="cyberTitle">
       <div class="cyber-grid-bg" aria-hidden="true"></div>
       <div class="chapter-head">
         <span class="chapter-no" aria-hidden="true">2</span>
-        <h2 id="cyberTitle" class="chapter-title"><span>AI CYBER</span> <span>450</span></h2>
+        <h2 id="cyberTitle" class="chapter-title" data-c-title="cyber.title"><span>AI CYBER</span> <span>450</span></h2>
       </div>
 
       <div class="split">
@@ -149,7 +149,7 @@
           </div>
 
           <button class="btn btn-glow" id="visionBtn" aria-expanded="false" aria-controls="visionPanel">
-            <span class="btn-text">Discover My Vision</span>
+            <span class="btn-text" data-c="cyber.button">Discover My Vision</span><span class="btn-text-close">Hide my vision</span>
           </button>
 
           <div class="reveal" id="visionPanel" role="region" aria-label="AI CYBER 450 vision" hidden>
@@ -178,16 +178,16 @@
             <div class="radar"><span class="sweep"></span><span class="blip b1"></span><span class="blip b2"></span><span class="blip b3"></span></div>
             <pre class="term-lines" id="termLines"></pre>
           </div>
-          <figcaption><span class="tag tag-illus">Illustration</span> How the concept could look. Not a working product.</figcaption>
+          <figcaption><span class="tag tag-illus">Illustration</span> <span data-c="cyber.illustrationCaption">How the concept could look. Not a working product.</span></figcaption>
         </figure>
       </div>
     </section>
 
     <!-- 4. CONAKRYGO -->
-    <section class="chapter project conakry" id="conakrygo" aria-labelledby="conakryTitle">
+    <section class="chapter project conakry" id="conakrygo" data-section="conakrygo" aria-labelledby="conakryTitle">
       <div class="chapter-head">
         <span class="chapter-no" aria-hidden="true">3</span>
-        <h2 id="conakryTitle" class="chapter-title"><span>ConakryGo</span></h2>
+        <h2 id="conakryTitle" class="chapter-title" data-c-title="conakrygo.title"><span>ConakryGo</span></h2>
       </div>
 
       <div class="split">
@@ -207,7 +207,7 @@
               <span class="lock" aria-hidden="true">
                 <svg viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path class="shackle" d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
               </span>
-              <span class="btn-text">Explore ConakryGo</span>
+              <span class="btn-text" data-c="conakrygo.button">Explore ConakryGo</span><span class="btn-text-close">Close</span>
             </button>
             <div class="reveal" id="conakryPanel" role="region" aria-label="ConakryGo features" hidden>
               <div class="reveal-inner">
@@ -222,15 +222,15 @@
           </div>
 
           <div class="project-links">
-            <a class="btn btn-dark" href="https://github.com/diallme-coder/rideshare" target="_blank" rel="noopener" data-c-href="conakrygo.github" data-c-keep>View the code on GitHub</a>
-            <a class="btn btn-outline-dark" href="#" target="_blank" rel="noopener" data-c-href="conakrygo.live" hidden>Open the live app</a>
+            <a class="btn btn-dark" href="https://github.com/diallme-coder/rideshare" target="_blank" rel="noopener" data-c-href="conakrygo.github" data-c-keep data-c="conakrygo.githubLabel">View the code on GitHub</a>
+            <a class="btn btn-outline-dark" href="#" target="_blank" rel="noopener" data-c-href="conakrygo.live" hidden data-c="conakrygo.liveLabel">Open the live app</a>
           </div>
         </div>
 
         <figure class="phones">
           <div class="phone-pair">
-            <img class="phone p1" src="images/conakrygo-customer-home.jpg" width="430" height="880" loading="lazy" alt="ConakryGo customer app home screen with ride options: moto, taxi, comfort, parcels, meals and shopping">
-            <img class="phone p2" src="images/conakrygo-driver-offer.jpg" width="430" height="880" loading="lazy" alt="ConakryGo driver app showing a new taxi request with the fare in Guinean francs and Accept and Decline buttons">
+            <img class="phone p1" data-c-img="conakrygo.screenshots.0" src="images/conakrygo-customer-home.jpg" width="430" height="880" loading="lazy" alt="ConakryGo customer app home screen with ride options: moto, taxi, comfort, parcels, meals and shopping">
+            <img class="phone p2" data-c-img="conakrygo.screenshots.1" src="images/conakrygo-driver-offer.jpg" width="430" height="880" loading="lazy" alt="ConakryGo driver app showing a new taxi request with the fare in Guinean francs and Accept and Decline buttons">
           </div>
           <figcaption><span class="tag tag-shot">Screenshot</span> <span data-c="conakrygo.caption">Customer app and driver app, from my project's demo data.</span></figcaption>
         </figure>
@@ -238,16 +238,16 @@
     </section>
 
     <!-- 5. SMARTSHARE CLASSROOM (diall_meet-board) -->
-    <section class="chapter project smartshare" id="smartshare" aria-labelledby="smartTitle">
+    <section class="chapter project smartshare" id="smartshare" data-section="meetboard" aria-labelledby="smartTitle">
       <div class="chapter-head">
         <span class="chapter-no" aria-hidden="true">4</span>
-        <h2 id="smartTitle" class="chapter-title"><span>SmartShare</span> <span>Classroom</span></h2>
+        <h2 id="smartTitle" class="chapter-title" data-c-title="meetboard.title"><span>SmartShare</span> <span>Classroom</span></h2>
       </div>
 
       <figure class="browser-shot">
         <div class="browser-frame">
           <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>diallmeet-board.vercel.app</span></div>
-          <img src="images/smartshare-home.jpg" width="1120" height="665" loading="lazy" alt="SmartShare Classroom home page: Every lesson in one shared room, with Start a meeting and Join with a code buttons beside a live lesson with a whiteboard">
+          <img data-c-img="meetboard.screenshot" src="images/smartshare-home.jpg" width="1120" height="665" loading="lazy" alt="SmartShare Classroom home page: Every lesson in one shared room, with Start a meeting and Join with a code buttons beside a live lesson with a whiteboard">
         </div>
         <figcaption><span class="tag tag-shot">Screenshot</span> <span data-c="meetboard.caption">The SmartShare Classroom home page (repository: diall_meet-board).</span></figcaption>
       </figure>
@@ -264,14 +264,14 @@
             <li>HTML</li><li>CSS</li><li>JavaScript</li><li>WebRTC</li><li>Node.js</li><li>Supabase</li>
           </ul>
           <div class="project-links">
-            <a class="btn btn-dark" href="https://diallmeet-board.vercel.app" target="_blank" rel="noopener" data-c-href="meetboard.live">Visit the live site</a>
-            <a class="btn btn-outline-dark" href="https://github.com/diallme-coder/diall_meet-board" target="_blank" rel="noopener" data-c-href="meetboard.github" data-c-keep>View the code on GitHub</a>
+            <a class="btn btn-dark" href="https://diallmeet-board.vercel.app" target="_blank" rel="noopener" data-c-href="meetboard.live" data-c="meetboard.liveLabel">Visit the live site</a>
+            <a class="btn btn-outline-dark" href="https://github.com/diallme-coder/diall_meet-board" target="_blank" rel="noopener" data-c-href="meetboard.github" data-c-keep data-c="meetboard.githubLabel">View the code on GitHub</a>
           </div>
         </div>
 
         <div class="smart-side">
           <button class="btn btn-glow btn-smart" id="smartBtn" aria-expanded="false" aria-controls="smartPanel">
-            <span class="btn-text">See what it can do</span>
+            <span class="btn-text" data-c="meetboard.button">See what it can do</span><span class="btn-text-close">Hide features</span>
           </button>
           <div class="reveal" id="smartPanel" role="region" aria-label="SmartShare Classroom features" hidden>
             <div class="reveal-inner">
@@ -288,10 +288,10 @@
     </section>
 
     <!-- 5. LOOKING AHEAD TO 2027 -->
-    <section class="chapter ahead" id="ahead" aria-labelledby="aheadTitle">
+    <section class="chapter ahead" id="ahead" data-section="ahead" aria-labelledby="aheadTitle">
       <div class="chapter-head">
         <span class="chapter-no" aria-hidden="true">5</span>
-        <h2 id="aheadTitle" class="chapter-title"><span>Looking ahead</span> <span>to 2027</span></h2>
+        <h2 id="aheadTitle" class="chapter-title" data-c-title="ahead.title"><span>Looking ahead</span> <span>to 2027</span></h2>
       </div>
 
       <div class="ahead-intro">
@@ -322,9 +322,9 @@
       </ul>
 
       <p class="best" aria-label="The Best Is Yet to Come.">
-        <span aria-hidden="true">The Best</span>
-        <span aria-hidden="true">Is Yet</span>
-        <span aria-hidden="true">to Come.</span>
+        <span aria-hidden="true" data-c="ahead.closingLines.0">The Best</span>
+        <span aria-hidden="true" data-c="ahead.closingLines.1">Is Yet</span>
+        <span aria-hidden="true" data-c="ahead.closingLines.2">to Come.</span>
       </p>
     </section>
 
@@ -335,9 +335,9 @@
         <p class="closing-msg" data-c="closing.message">Every big goal starts as an idea someone refuses to let go of. I am still learning, still building, and still dreaming bigger. If my story speaks to you, pass it on.</p>
 
         <div class="share-row">
-          <button class="btn btn-light" id="shareBtn" type="button">Share my journey</button>
-          <button class="btn btn-outline" id="copyBtn" type="button">Copy link</button>
-          <a class="btn btn-outline" id="linkedinBtn" href="https://www.linkedin.com/sharing/share-offsite/?url=" target="_blank" rel="noopener">Post on LinkedIn</a>
+          <button class="btn btn-light" id="shareBtn" type="button" data-c="closing.shareLabel">Share my journey</button>
+          <button class="btn btn-outline" id="copyBtn" type="button" data-c="closing.copyLabel">Copy link</button>
+          <a class="btn btn-outline" id="linkedinBtn" href="https://www.linkedin.com/sharing/share-offsite/?url=" target="_blank" rel="noopener" data-c="closing.linkedinLabel">Post on LinkedIn</a>
         </div>
         <p class="share-status" id="shareStatus" role="status" aria-live="polite"></p>
 
@@ -349,7 +349,7 @@
       </div>
 
       <footer class="footer">
-        <p>Mahmoud Diallo, 2026. AI CYBER 450 is a concept. ConakryGo and SmartShare Classroom are projects in development.</p>
+        <p data-c="footer.note">Mahmoud Diallo, 2026. AI CYBER 450 is a concept. ConakryGo and SmartShare Classroom are projects in development.</p>
         <a href="#welcome" class="to-top">Back to the top</a>
       </footer>
     </section>

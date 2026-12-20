@@ -33,46 +33,55 @@ There is no build command and no framework: Vercel serves the files as they are.
 
 Open https://dialldiscover-ai-me.vercel.app/admin.html. It is not linked from the site, and search engines are told not to list it.
 
-1. **Get a GitHub token** (once). On GitHub: profile picture, **Settings**, **Developer settings**,
-   **Personal access tokens**, **Fine-grained tokens**, **Generate new token**.
-   - Repository access: **Only select repositories**, then **diall_discover-AI-ME**
-   - Permissions: **Contents**, set to **Read and write**
-   - Expiration: 90 days is a good choice. Make a new one when it expires.
-2. **Connect.** Paste the token and select **Connect**. Tick "Keep me signed in" only on your own device.
-3. **Edit.** Open any section and change the text. The live preview shows your changes right away.
-   - Story paragraphs and "Built with" tags: **Add** and **Remove** buttons.
-   - Project links: the GitHub link and the live app link for ConakryGo and SmartShare Classroom. Leave a live link empty to hide its button.
-   - Photos: **Choose photo**. Photos are resized to 1600 px and hidden details (like GPS location) are removed.
-4. **Save and publish.** Vercel redeploys and your live site updates in about a minute.
+### Access
 
-Good to know:
+- **Only @diallme-coder can sign in.** The admin checks which GitHub account a token belongs to and refuses everyone else's.
+- Sign in with a GitHub **fine-grained token** (once): profile picture, **Settings**, **Developer settings**, **Personal access tokens**, **Fine-grained tokens**, **Generate new token**.
+  - Repository access: **Only select repositories**, then **diall_discover-AI-ME**
+  - Permissions: **Contents**, set to **Read and write**
+  - Expiration: 90 days is a good choice. The Access panel shows when it expires.
+- The token stays in your browser (only until you close the tab, unless you tick "Keep me signed in") and is only sent to GitHub.
+- You are **signed out automatically after 30 minutes** without activity.
+- The Access panel lists the **recent changes** to the site, so you can spot anything you didn't do.
+- Lost a device or think a token leaked? Delete it on GitHub (**Manage tokens on GitHub** in the Access panel). It stops working everywhere at once.
+- The real lock is GitHub itself: only accounts with write access to this repository can change the site. Keep the repository's collaborator list empty.
 
-- Without a token you can still open the admin page and look around, but you can't save.
-- **Download backup** saves a copy of all your text to your computer.
-- **Discard changes** throws away unsaved edits and reloads the latest version from GitHub.
-- The "Concept in development" and "Project in development" labels can't be removed from the admin page.
-- If a save says the site changed on GitHub, someone (or you, on another device) saved first. Download a backup, select **Discard changes**, and redo your edit.
-- Keep your token private. If it is ever exposed, delete it on GitHub under Fine-grained tokens and make a new one.
+### What you can change
+
+| Area | What you can edit |
+|---|---|
+| Sections | Order of the five middle chapters, and show or hide each one. Chapter numbers and the menu follow. |
+| Colors | The five site colors, three ready-made palettes, and a readability check for every text and background pair. |
+| Page title and link preview | Browser tab title, search description, LinkedIn and messaging preview title, description and image (cropped to 1200 x 630). |
+| Every chapter | All text: menu labels, titles, paragraphs, buttons, cards, features, tags, captions, footer. |
+| Pictures | Portrait, study photo, ConakryGo phone screenshots, SmartShare screenshot, link preview image, each with alt text for screen readers. |
+| Links | GitHub, LinkedIn, and each project's GitHub and live links (empty live links hide their button). |
+
+The "Concept in development" and "Project in development" labels can't be removed from the admin page.
+
+### How publishing works
+
+Select **Save and publish**. The admin sends everything (text, new pictures, removed pictures, and the page title for search engines) as **one commit** to GitHub, and Vercel redeploys the site in about a minute. If the site changed on GitHub since you loaded the admin page, publishing stops and tells you instead of overwriting newer work.
+
+- **Download backup** saves your text, links, colors and layout to a file. **Restore backup** loads one back in (then publish to make it live).
+- **Discard changes** throws away unsaved edits and reloads the latest version.
+- New pictures are resized for the web, saved as JPEG without hidden details like GPS location, and stored in `images/uploads/`. A replaced or removed upload is deleted in the same commit.
+- To undo a published change, use Vercel's **Instant Rollback**, or restore a backup and publish again.
 
 You can also edit `content.json` directly on GitHub (open the file and select the pencil icon).
 
 ## Add your photos
 
-Use the admin page's **Choose photo** button, or drop photos into `images/` with these exact names. The page swaps each placeholder for the real photo on its own.
+Use the admin page's **Choose picture** buttons. Best shapes: portrait 4:5 (for example 1200 x 1500 px), study photo 4:3, phone screenshots about 430 x 880, the SmartShare screenshot about 1120 x 665, and any picture for the link preview (it is cropped to 1200 x 630).
 
-| File | Section | Shape |
-|------|---------|-------|
-| `images/hero.jpg` | Welcome (portrait) | Portrait, 4:5 (for example 1200 x 1500 px) |
-| `images/academic.jpg` | Academic growth | Landscape, 4:3 (for example 1600 x 1200 px) |
-
-The project chapters use real screenshots of your apps (`images/conakrygo-*.jpg`, `images/smartshare-home.jpg`). To replace them, keep the same file names and shapes (phone screenshots 430 x 880, the SmartShare page 1120 x 665).
+For safety, the site only shows pictures stored in this site's `images/` folder. A link to a picture on another website is ignored.
 
 ## Security headers
 
 `vercel.json` sends a Content Security Policy and other security headers on every page. Two things to know if you edit code:
 
-- The small inline script in the `<head>` of `index.html` is allowed by its SHA-256 hash in `vercel.json`. If you change that script, update the hash (or move the code into `script.js`).
-- The page can only load fonts from Google Fonts and talk to `api.github.com` (for the admin page). Adding another outside service means adding it to the policy.
+- The small inline script in the `<head>` of `index.html` is allowed by its SHA-256 hash in `vercel.json`. If you change that script, update the hash (or move the code into `script.js`). The admin page never changes that script.
+- The page can only load fonts from Google Fonts, show your GitHub avatar in the admin, and talk to `api.github.com` (for the admin page). Adding another outside service means adding it to the policy.
 
 ## Preview on your computer
 
@@ -88,7 +97,8 @@ Run this after every change:
 - [ ] Tap **Discover My Vision**, **Explore ConakryGo** and **See what it can do**. Each opens and closes.
 - [ ] Tap the GitHub and live-site buttons in both project chapters. Each opens the right page in a new tab.
 - [ ] Tap **Copy link**, **Share my journey** and **Post on LinkedIn**.
-- [ ] Open `admin.html`, connect, change one word, and select **Save and publish**. About a minute later, the live site shows the change.
+- [ ] Open `admin.html`, sign in, change one word, and select **Save and publish**. About a minute later, the live site shows the change.
+- [ ] In the admin, move a chapter up, hide one, and pick another color palette. Check the preview, then select **Discard changes**.
 - [ ] On a computer, press **Tab** repeatedly. Every link and button gets a visible outline, and **Enter** or **Space** works on each button.
 
 ## Share it on LinkedIn

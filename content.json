@@ -1,26 +1,85 @@
 {
+  "version": 2,
+  "settings": {
+    "siteUrl": "https://dialldiscover-ai-me.vercel.app",
+    "pageTitle": "Mahmoud Diallo | My 2026 Journey",
+    "description": "Mahmoud Diallo's 2026 in review: academic growth, the AI CYBER 450 concept, the ConakryGo rideshare project, SmartShare Classroom, and goals for 2027.",
+    "shareTitle": "Mahmoud Diallo | My 2026 Journey",
+    "shareDescription": "2026: The year I turned ideas into possibilities. Academic growth, cybersecurity, AI, ConakryGo and SmartShare Classroom.",
+    "shareImage": {
+      "src": "images/share-card.png",
+      "alt": "Mahmoud Diallo, 2026: the year I turned ideas into possibilities"
+    }
+  },
+  "theme": {
+    "blue": "#0057FF",
+    "pink": "#FF2D8D",
+    "orange": "#FF8A00",
+    "navy": "#08122F",
+    "cream": "#FFF6E9"
+  },
+  "layout": [
+    {
+      "id": "academic",
+      "visible": true
+    },
+    {
+      "id": "cyber",
+      "visible": true
+    },
+    {
+      "id": "conakrygo",
+      "visible": true
+    },
+    {
+      "id": "meetboard",
+      "visible": true
+    },
+    {
+      "id": "ahead",
+      "visible": true
+    }
+  ],
   "hero": {
+    "firstName": "Mahmoud",
+    "lastName": "Diallo",
     "hello": "Welcome to my year in review",
     "headline": "2026: The Year I Turned Ideas Into Possibilities.",
+    "button": "Start the story",
+    "photo": {
+      "src": "",
+      "alt": "Portrait of Mahmoud Diallo"
+    },
     "photoCaption": "Mahmoud Diallo, 2026"
   },
   "academic": {
+    "navLabel": "Academic",
+    "title": "Academic growth",
     "lead": "2026 was a year of learning on purpose.",
     "paragraphs": [
       "As a student at SUNY Canton, I spent the fall in CYBR 450, Cybersecurity Body of Knowledge, studying how the field is organized through frameworks like the DHS Essential Body of Knowledge and the (ISC)² Common Body of Knowledge.",
       "Not every week was easy. Some topics took more than one reading, and some ideas only clicked after I tried to build something with them. I kept going, and I learned by doing: writing code, testing it, breaking it, and fixing it again.",
       "The biggest growth was not a single grade or assignment. It was learning how to stay with a hard problem until it made sense."
     ],
+    "photo": {
+      "src": "",
+      "alt": "Mahmoud Diallo during his studies in 2026"
+    },
     "photoCaption": "Studying, building, repeating",
+    "lessonKicker": "My biggest lesson of 2026",
     "lessonTeaser": "One idea changed how I study, build and plan.",
-    "lessonText": "Determination is not a burst of motivation. It is coming back to the work one more time, especially when it is hard. And learning never finishes: every answer opens a better question."
+    "lessonText": "Determination is not a burst of motivation. It is coming back to the work one more time, especially when it is hard. And learning never finishes: every answer opens a better question.",
+    "lessonButton": "Reveal my biggest lesson"
   },
   "cyber": {
+    "navLabel": "AI CYBER 450",
+    "title": "AI CYBER 450",
     "lead": "An idea for an AI-powered cybersecurity platform.",
     "paragraphs": [
       "Cybersecurity problems are often buried in logs, settings and long reports. AI CYBER 450 is my developing concept for a platform that uses AI to help people make sense of them, and to learn the field while they do.",
       "It is still a vision, not a finished product. Here is what I want it to do."
     ],
+    "button": "Discover My Vision",
     "pillars": [
       {
         "title": "Study",
@@ -34,9 +93,12 @@
         "title": "Help solve",
         "text": "Suggest clear next steps and explain the reasoning, so people can act with confidence and learn as they go."
       }
-    ]
+    ],
+    "illustrationCaption": "How the concept could look. Not a working product."
   },
   "conakrygo": {
+    "navLabel": "ConakryGo",
+    "title": "ConakryGo",
     "lead": "Rides, moto-taxis and deliveries, built for Conakry.",
     "paragraphs": [
       "ConakryGo is a ride-sharing and delivery platform I am building for Guinea: taxis, moto-taxis, package delivery, and food and shopping orders in one app.",
@@ -50,6 +112,7 @@
       "Redis",
       "Flutter"
     ],
+    "button": "Explore ConakryGo",
     "features": [
       {
         "title": "Apps for every role",
@@ -68,11 +131,25 @@
         "text": "Book a ride from tomorrow up to 7 days ahead, in the app, by SMS or by phone, with a reminder one hour before."
       }
     ],
+    "screenshots": [
+      {
+        "src": "images/conakrygo-customer-home.jpg",
+        "alt": "ConakryGo customer app home screen with ride options: moto, taxi, comfort, parcels, meals and shopping"
+      },
+      {
+        "src": "images/conakrygo-driver-offer.jpg",
+        "alt": "ConakryGo driver app showing a new taxi request with the fare in Guinean francs and Accept and Decline buttons"
+      }
+    ],
     "caption": "Customer app and driver app, from my project's demo data.",
     "github": "https://github.com/diallme-coder/rideshare",
-    "live": ""
+    "githubLabel": "View the code on GitHub",
+    "live": "",
+    "liveLabel": "Open the live app"
   },
   "meetboard": {
+    "navLabel": "SmartShare",
+    "title": "SmartShare Classroom",
     "lead": "Every lesson in one shared room.",
     "paragraphs": [
       "SmartShare Classroom is an online classroom I am building for homework help and tutoring: video lessons, screen sharing, a live whiteboard and document sharing, with dashboards for students, parents, tutors and admins.",
@@ -86,6 +163,7 @@
       "Node.js",
       "Supabase"
     ],
+    "button": "See what it can do",
     "features": [
       {
         "title": "Live lessons",
@@ -104,11 +182,19 @@
         "text": "Private meetings for invited users, private file storage with short-lived links, and two-factor sign-in for admins."
       }
     ],
+    "screenshot": {
+      "src": "images/smartshare-home.jpg",
+      "alt": "SmartShare Classroom home page: Every lesson in one shared room, with Start a meeting and Join with a code buttons beside a live lesson with a whiteboard"
+    },
     "caption": "The SmartShare Classroom home page (repository: diall_meet-board).",
     "live": "https://diallmeet-board.vercel.app",
-    "github": "https://github.com/diallme-coder/diall_meet-board"
+    "liveLabel": "Visit the live site",
+    "github": "https://github.com/diallme-coder/diall_meet-board",
+    "githubLabel": "View the code on GitHub"
   },
   "ahead": {
+    "navLabel": "2027",
+    "title": "Looking ahead to 2027",
     "lead": "Next year is about turning possibilities into progress. These are my goals.",
     "goals": [
       {
@@ -127,11 +213,23 @@
         "title": "Building",
         "text": "Keep improving ConakryGo and SmartShare Classroom, and turn what I learn into better, safer software."
       }
+    ],
+    "closingLines": [
+      "The Best",
+      "Is Yet",
+      "to Come."
     ]
   },
   "closing": {
+    "navLabel": "Share",
     "title": "Thank you for being part of my 2026.",
-    "message": "Every big goal starts as an idea someone refuses to let go of. I am still learning, still building, and still dreaming bigger. If my story speaks to you, pass it on."
+    "message": "Every big goal starts as an idea someone refuses to let go of. I am still learning, still building, and still dreaming bigger. If my story speaks to you, pass it on.",
+    "shareLabel": "Share my journey",
+    "copyLabel": "Copy link",
+    "linkedinLabel": "Post on LinkedIn"
+  },
+  "footer": {
+    "note": "Mahmoud Diallo, 2026. AI CYBER 450 is a concept. ConakryGo and SmartShare Classroom are projects in development."
   },
   "links": {
     "github": "https://github.com/diallme-coder",
