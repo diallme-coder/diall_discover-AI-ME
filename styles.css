@@ -23,6 +23,7 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
 html { scroll-behavior: smooth; scroll-padding-top: 4.5rem; overflow-x: clip; }
 body {
   margin: 0;
@@ -46,7 +47,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
   outline-offset: 4px;
   border-radius: 6px;
 }
-.ahead :focus-visible, .business :focus-visible { outline-color: var(--navy); }
+.ahead :focus-visible, .conakry :focus-visible, .smartshare :focus-visible { outline-color: var(--navy); }
 
 .skip-link {
   position: absolute; left: 1rem; top: -4rem; z-index: 100;
@@ -405,12 +406,12 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .term-lines .cursor { display: inline-block; width: .55em; height: 1.05em; background: var(--pink); vertical-align: -0.15em; animation: pulse 1s steps(1) infinite; }
 .terminal-fig figcaption { margin-top: .9rem; font-size: .95rem; color: var(--ice); }
 
-/* ---------- 4. Business ---------- */
-.business { background: var(--orange); color: var(--navy); }
-.business::before { background: var(--pink); }
-.business::after { background: var(--blue); width: clamp(120px, 20vw, 280px); bottom: -10%; right: -6%; }
-.business .chapter-no { color: var(--navy); }
-.business .chapter-title { font-size: clamp(2.2rem, 8.6vw, 7rem); }
+/* ---------- Projects: ConakryGo + SmartShare ---------- */
+.conakry { background: var(--orange); color: var(--navy); }
+.conakry::before { background: var(--pink); }
+.conakry::after { background: var(--blue); width: clamp(120px, 20vw, 280px); bottom: -10%; right: -6%; }
+.conakry .chapter-no, .smartshare .chapter-no { color: var(--navy); }
+.smartshare .chapter-title { font-size: clamp(2.3rem, 8.4vw, 7rem); }
 
 .unlock {
   margin-top: 2rem; background: var(--navy); border: var(--outline);
@@ -450,12 +451,50 @@ button { font: inherit; color: inherit; cursor: pointer; }
 }
 .plans h3 { font-family: var(--display); font-weight: 800; font-size: 1.2rem; }
 
-.biz-illus { width: 100%; max-width: 30rem; justify-self: center; }
-.biz-illus svg { width: 100%; height: auto; filter: drop-shadow(6px 6px 0 var(--navy)); }
-.biz-illus figcaption { margin-top: .75rem; font-size: .95rem; text-align: center; }
-.biz-illus .tag-illus { background: var(--navy); color: var(--white); }
-.js .in-view .biz-illus .receipt { animation: float 5s ease-in-out infinite; }
-@keyframes float { 50% { transform: translateY(-8px); } }
+.js .in-view 
+
+.stack { display: flex; flex-wrap: wrap; gap: .45rem; margin: 1.5rem 0 0; }
+.stack li {
+  padding: .25rem .75rem; border-radius: 999px; border: 2px solid var(--navy);
+  font-family: var(--display); font-weight: 700; font-size: .9rem; background: rgba(255, 255, 255, .35);
+}
+.project-links { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.75rem; }
+.btn-dark { background: var(--navy); color: var(--white); border-color: var(--navy); }
+.btn-dark:hover { background: var(--blue); border-color: var(--blue); }
+.btn-outline-dark { background: transparent; color: var(--navy); border-color: var(--navy); }
+.btn-outline-dark:hover { background: var(--navy); color: var(--white); }
+.tag-shot { background: var(--navy); color: var(--white); }
+.conakry .unlock { margin-top: 2rem; }
+
+.phones { width: 100%; max-width: 30rem; justify-self: center; }
+.phone-pair { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 0; padding: 1rem 0 4.5rem; }
+.phone {
+  width: 100%; height: auto; border-radius: 26px; border: 5px solid var(--navy);
+  box-shadow: 8px 8px 0 var(--navy); background: var(--white);
+}
+.phone.p1 { transform: rotate(-4deg); position: relative; z-index: 1; }
+.phone.p2 { transform: rotate(5deg) translate(-12%, 2rem); }
+.phones figcaption { text-align: center; font-size: .95rem; }
+
+.smartshare { background: var(--cream); color: var(--navy); }
+.smartshare::before { background: var(--blue); opacity: .9; }
+.smartshare::after { background: var(--pink); }
+.browser-shot { margin-bottom: clamp(2.5rem, 6vw, 4rem); }
+.browser-frame { border: 4px solid var(--navy); border-radius: 20px; overflow: hidden; box-shadow: 8px 8px 0 var(--navy); background: var(--navy); }
+.browser-frame img { display: block; width: 100%; height: auto; }
+.browser-bar {
+  display: flex; align-items: center; gap: .45rem; padding: .55rem 1rem;
+  background: var(--navy); color: var(--ice); font-size: .85rem;
+}
+.browser-bar i { width: .7rem; height: .7rem; border-radius: 50%; background: var(--pink); flex: none; }
+.browser-bar i:nth-child(2) { background: var(--orange); }
+.browser-bar i:nth-child(3) { background: var(--blue); }
+.browser-bar span { margin-left: .5rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.browser-shot figcaption { margin-top: 1.25rem; font-size: .95rem; }
+.smart-side { display: grid; gap: 0; align-content: start; }
+.btn-smart { margin-top: 0; justify-self: start; }
+.pillars-light li { background: var(--white); border-top-color: var(--navy); border-right-color: var(--navy); border-bottom-color: var(--navy); }
+.pillars-light p { color: var(--navy); }
 
 /* ---------- 5. Ahead ---------- */
 .ahead { background: var(--pink); color: var(--navy); }
@@ -473,7 +512,9 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .g-edu svg { stroke: var(--blue); }
 .g-cyber svg { stroke: var(--pink); }
 .g-ai svg { stroke: var(--navy); }
-.g-biz svg { stroke: var(--orange); }
+.g-build svg { stroke: var(--orange); }
+.pillars li:nth-child(4) { border-left-color: var(--navy); transition-delay: .3s; }
+.plans li:nth-child(4) { transition-delay: .3s; }
 
 .best {
   margin-top: clamp(3.5rem, 9vw, 6rem);

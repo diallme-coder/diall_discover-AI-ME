@@ -24,9 +24,10 @@
       if (!Array.isArray(list)) return;
       var items = list.filter(function (t) { return typeof t === 'string' && t.trim() !== ''; });
       if (!items.length) return;
+      var tag = box.getAttribute('data-c-item') || 'p';
       box.textContent = '';
       items.forEach(function (t) {
-        var p = document.createElement('p');
+        var p = document.createElement(tag);
         p.textContent = t.trim();
         box.appendChild(p);
       });
@@ -34,7 +35,7 @@
     $$('[data-c-href]').forEach(function (a) {
       var url = safeUrl(getPath(data, a.getAttribute('data-c-href')));
       if (url) { a.href = url; a.hidden = false; }
-      else if (a.getAttribute('data-c-href') !== 'links.github') { a.hidden = true; }
+      else if (!a.hasAttribute('data-c-keep')) { a.hidden = true; }
     });
   }
   window.applyContent = applyContent; // used by the admin page's live preview
@@ -147,7 +148,7 @@
   flipBtn.addEventListener('click', toggleFlip);
   $('.flip-inner', flip).addEventListener('click', toggleFlip);
 
-  /* ---------- Reveal panels (vision + business) ---------- */
+  /* ---------- Reveal panels (vision, ConakryGo, SmartShare) ---------- */
   function wireReveal(btn, openLabel, closeLabel) {
     var panel = document.getElementById(btn.getAttribute('aria-controls'));
     var label = $('.btn-text', btn);
@@ -167,7 +168,8 @@
     });
   }
   wireReveal($('#visionBtn'), 'Discover My Vision', 'Hide My Vision');
-  wireReveal($('#businessBtn'), 'Unlock My Business Vision', 'Lock it again');
+  wireReveal($('#conakryBtn'), 'Explore ConakryGo', 'Close');
+  wireReveal($('#smartBtn'), 'See what it can do', 'Hide features');
 
   /* ---------- Cyber terminal (illustration only) ---------- */
   var term = $('#termLines');

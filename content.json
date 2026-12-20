@@ -22,29 +22,111 @@
       "It is still a vision, not a finished product. Here is what I want it to do."
     ],
     "pillars": [
-      { "title": "Study", "text": "Explain cybersecurity concepts clearly, across the domains of the field, so learners can build real understanding." },
-      { "title": "Analyze", "text": "Break a security challenge into its parts: what happened, what is at risk, and which signals matter." },
-      { "title": "Help solve", "text": "Suggest clear next steps and explain the reasoning, so people can act with confidence and learn as they go." }
+      {
+        "title": "Study",
+        "text": "Explain cybersecurity concepts clearly, across the domains of the field, so learners can build real understanding."
+      },
+      {
+        "title": "Analyze",
+        "text": "Break a security challenge into its parts: what happened, what is at risk, and which signals matter."
+      },
+      {
+        "title": "Help solve",
+        "text": "Suggest clear next steps and explain the reasoning, so people can act with confidence and learn as they go."
+      }
     ]
   },
-  "business": {
-    "lead": "Two everyday needs, one trusted place.",
+  "conakrygo": {
+    "lead": "Rides, moto-taxis and deliveries, built for Conakry.",
     "paragraphs": [
-      "Tax season and shipping a package have something in common: people want them done right, quickly, by someone they trust. My business concept combines tax preparation and package shipping services under one roof, with technology that makes each visit simpler."
+      "ConakryGo is a ride-sharing and delivery platform I am building for Guinea: taxis, moto-taxis, package delivery, and food and shopping orders in one app.",
+      "It is designed for how people in Conakry live and pay: Orange Money, MTN MoMo or cash, French and English, a data-saver mode for 2G, and booking by SMS or through a call center for people without a smartphone."
     ],
-    "plans": [
-      { "title": "A customer-friendly website", "text": "Clear services, simple steps, and information customers can find on any phone." },
-      { "title": "Professional receipts", "text": "Clean, accurate receipts for every service, so customers always have a record." },
-      { "title": "Efficient service management", "text": "Organized tools for tracking appointments, tax files and shipments, so less time is spent waiting." }
-    ]
+    "stack": [
+      "Node.js",
+      "Express",
+      "Socket.IO",
+      "PostgreSQL",
+      "Redis",
+      "Flutter"
+    ],
+    "features": [
+      {
+        "title": "Apps for every role",
+        "text": "Customer and driver apps, a merchant portal for restaurants and shops, and dashboards for operations staff and super admins."
+      },
+      {
+        "title": "Smart dispatch",
+        "text": "Each trip goes to the nearest available driver first. The search widens when needed, and the trip is re-sent automatically if a driver declines."
+      },
+      {
+        "title": "Safety first",
+        "text": "A rider PIN to start each trip, an SOS button that alerts the team and emergency contacts, shareable trip links and verified drivers."
+      },
+      {
+        "title": "Rides booked ahead",
+        "text": "Book a ride from tomorrow up to 7 days ahead, in the app, by SMS or by phone, with a reminder one hour before."
+      }
+    ],
+    "caption": "Customer app and driver app, from my project's demo data.",
+    "github": "https://github.com/diallme-coder/rideshare",
+    "live": ""
+  },
+  "meetboard": {
+    "lead": "Every lesson in one shared room.",
+    "paragraphs": [
+      "SmartShare Classroom is an online classroom I am building for homework help and tutoring: video lessons, screen sharing, a live whiteboard and document sharing, with dashboards for students, parents, tutors and admins.",
+      "Security is part of the design, not an add-on. That is where this project meets what I study in cybersecurity."
+    ],
+    "stack": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "WebRTC",
+      "Node.js",
+      "Supabase"
+    ],
+    "features": [
+      {
+        "title": "Live lessons",
+        "text": "Video and audio, screen sharing, a shared whiteboard, chat and raised hands, all in the browser with nothing to install."
+      },
+      {
+        "title": "Five roles",
+        "text": "Separate dashboards for students, parents, tutors, admins and super admins, with permissions enforced in the database."
+      },
+      {
+        "title": "Parents in control",
+        "text": "Students under 18 join only the lessons and study groups a parent approved, and parents can follow their progress."
+      },
+      {
+        "title": "Private by default",
+        "text": "Private meetings for invited users, private file storage with short-lived links, and two-factor sign-in for admins."
+      }
+    ],
+    "caption": "The SmartShare Classroom home page (repository: diall_meet-board).",
+    "live": "https://diallmeet-board.vercel.app",
+    "github": "https://github.com/diallme-coder/diall_meet-board"
   },
   "ahead": {
     "lead": "Next year is about turning possibilities into progress. These are my goals.",
     "goals": [
-      { "title": "Education", "text": "Keep growing in my cybersecurity studies and go deeper into the frameworks behind the field." },
-      { "title": "Cybersecurity", "text": "Build hands-on skills by practicing how to find, explain and fix real security problems." },
-      { "title": "Artificial intelligence", "text": "Learn how to use AI responsibly and keep shaping the AI CYBER 450 concept." },
-      { "title": "Entrepreneurship", "text": "Develop my tax preparation and shipping concept into a clear, workable plan." }
+      {
+        "title": "Education",
+        "text": "Keep growing in my cybersecurity studies and go deeper into the frameworks behind the field."
+      },
+      {
+        "title": "Cybersecurity",
+        "text": "Build hands-on skills by practicing how to find, explain and fix real security problems."
+      },
+      {
+        "title": "Artificial intelligence",
+        "text": "Learn how to use AI responsibly and keep shaping the AI CYBER 450 concept."
+      },
+      {
+        "title": "Building",
+        "text": "Keep improving ConakryGo and SmartShare Classroom, and turn what I learn into better, safer software."
+      }
     ]
   },
   "closing": {

@@ -45,13 +45,31 @@
       ]
     },
     {
-      id: 'business', title: 'Entrepreneurship', color: '#FF8A00',
-      note: 'The "Business concept" label always shows on the site, so visitors know the business is not open yet.',
+      id: 'conakrygo', title: 'ConakryGo', color: '#FF8A00',
+      note: 'The "Project in development" label always shows on the site.',
       fields: [
-        { path: 'business.lead', label: 'Opening line', max: 120, required: true },
-        { path: 'business.paragraphs', label: 'Description', type: 'paragraphs', max: 600, maxItems: 4 },
-        { path: 'business.plans', label: '"Unlock My Business Vision" plans', type: 'group', itemLabel: 'Plan', count: 3,
-          sub: [{ key: 'title', label: 'Title', max: 50, required: true }, { key: 'text', label: 'Text', type: 'textarea', max: 220, required: true }] }
+        { path: 'conakrygo.lead', label: 'Opening line', max: 120, required: true },
+        { path: 'conakrygo.paragraphs', label: 'Description', type: 'paragraphs', max: 600, maxItems: 4 },
+        { path: 'conakrygo.stack', label: 'Built with (tags)', type: 'paragraphs', itemType: 'text', itemLabel: 'Tag', max: 30, maxItems: 10 },
+        { path: 'conakrygo.features', label: '"Explore ConakryGo" features', type: 'group', itemLabel: 'Feature', count: 4,
+          sub: [{ key: 'title', label: 'Title', max: 50, required: true }, { key: 'text', label: 'Text', type: 'textarea', max: 220, required: true }] },
+        { path: 'conakrygo.caption', label: 'Screenshot caption', max: 120, required: true },
+        { path: 'conakrygo.github', label: 'GitHub link', type: 'url', host: 'github.com', required: true, placeholder: 'https://github.com/your-name/your-repo' },
+        { path: 'conakrygo.live', label: 'Live app link (leave empty to hide the button)', type: 'url', placeholder: 'https://your-app.vercel.app' }
+      ]
+    },
+    {
+      id: 'meetboard', title: 'SmartShare Classroom', color: '#FFF6E9',
+      note: 'The "Project in development" label always shows on the site.',
+      fields: [
+        { path: 'meetboard.lead', label: 'Opening line', max: 120, required: true },
+        { path: 'meetboard.paragraphs', label: 'Description', type: 'paragraphs', max: 600, maxItems: 4 },
+        { path: 'meetboard.stack', label: 'Built with (tags)', type: 'paragraphs', itemType: 'text', itemLabel: 'Tag', max: 30, maxItems: 10 },
+        { path: 'meetboard.features', label: '"See what it can do" features', type: 'group', itemLabel: 'Feature', count: 4,
+          sub: [{ key: 'title', label: 'Title', max: 50, required: true }, { key: 'text', label: 'Text', type: 'textarea', max: 220, required: true }] },
+        { path: 'meetboard.caption', label: 'Screenshot caption', max: 120, required: true },
+        { path: 'meetboard.live', label: 'Live site link (leave empty to hide the button)', type: 'url', placeholder: 'https://your-app.vercel.app' },
+        { path: 'meetboard.github', label: 'GitHub link', type: 'url', host: 'github.com', required: true, placeholder: 'https://github.com/your-name/your-repo' }
       ]
     },
     {
@@ -362,8 +380,9 @@
     var list = el('div', { class: 'para-list' });
     var paras = getPath(state.draft, f.path);
     paras.forEach(function (t, i) {
-      var input = renderInput(f.path + '.' + i, { label: 'Paragraph ' + (i + 1), type: 'paragraph', max: f.max, required: true });
-      var remove = el('button', { type: 'button', class: 'btn btn-ghost btn-small', text: 'Remove', 'aria-label': 'Remove paragraph ' + (i + 1) });
+      var itemName = f.itemLabel || 'Paragraph';
+      var input = renderInput(f.path + '.' + i, { label: itemName + ' ' + (i + 1), type: f.itemType === 'text' ? 'text' : 'paragraph', max: f.max, required: true });
+      var remove = el('button', { type: 'button', class: 'btn btn-ghost btn-small', text: 'Remove', 'aria-label': 'Remove ' + itemName.toLowerCase() + ' ' + (i + 1) });
       remove.disabled = paras.length <= 1;
       remove.addEventListener('click', function () {
         var arr = getPath(state.draft, f.path); arr.splice(i, 1);
@@ -373,7 +392,7 @@
       });
       list.appendChild(el('div', { class: 'para' }, [input, remove]));
     });
-    var add = el('button', { type: 'button', class: 'btn btn-ghost btn-small', text: 'Add paragraph' });
+    var add = el('button', { type: 'button', class: 'btn btn-ghost btn-small', text: 'Add ' + (f.itemLabel || 'paragraph').toLowerCase() });
     add.disabled = paras.length >= f.maxItems;
     add.addEventListener('click', function () {
       var arr = getPath(state.draft, f.path); arr.push('');
