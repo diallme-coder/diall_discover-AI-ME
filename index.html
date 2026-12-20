@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f3e9">
+    <meta name="description" content="A little look back at a year of growing, gathering, and becoming.">
+    <title>2026, a year of becoming</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="The becoming project, back to top">
+        <span class="brand-mark" aria-hidden="true">✳</span>
+        <span>the becoming<br>project<span class="brand-period">.</span></span>
+      </a>
+      <span class="header-note">A LITTLE TIME CAPSULE <span>✦</span> 2026</span>
+      <a class="header-link" href="#moments">EXPLORE THE YEAR <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> A PERSONAL YEAR IN REVIEW <span class="eyebrow-line"></span> NO. 01</div>
+          <h1 id="hero-title">A little look back<br>at a lot of <em>becoming.</em></h1>
+          <p>For the big leaps, the little joys, and all the beautifully ordinary moments in between.</p>
+          <a class="button button-dark" href="#moments">COME TAKE A LOOK <span aria-hidden="true">↘</span></a>
+          <div class="hero-footnote"><span>01 — 04</span><span>SCROLL TO WANDER <span aria-hidden="true">↓</span></span></div>
+        </div>
+        <div class="hero-art" aria-label="Illustration of the sun setting over a landscape">
+          <div class="art-caption"><span>AN ODE TO THE IN-BETWEEN</span><span>✳</span></div>
+          <svg class="landscape" viewBox="0 0 620 680" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A warm sun over rolling hills">
+            <defs>
+              <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#df9674"/>
+                <stop offset=".58" stop-color="#edc49b"/>
+                <stop offset="1" stop-color="#f0ddba"/>
+              </linearGradient>
+              <linearGradient id="hill" x1="0" y1="0" x2="1" y2="1">
+                <stop stop-color="#8d8a66"/>
+                <stop offset="1" stop-color="#4f6045"/>
+              </linearGradient>
+              <filter id="grain">
+                <feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="3" stitchTiles="stitch"/>
+                <feColorMatrix type="saturate" values="0"/>
+              </filter>
+            </defs>
+            <rect width="620" height="680" fill="url(#sky)"/>
+            <circle cx="389" cy="210" r="89" fill="#f8e4bc" opacity=".92"/>
+            <path d="M0 390 Q106 301 227 378 T445 350 T660 345 V680 H0Z" fill="#a5a080"/>
+            <path d="M0 466 Q120 383 241 436 T466 401 T660 423 V680 H0Z" fill="#788365"/>
+            <path d="M-40 551 Q93 440 253 514 T620 468 V680 H0Z" fill="url(#hill)"/>
+            <path d="M-20 620 Q136 525 290 585 T640 540 V700 H-20Z" fill="#3e5541"/>
+            <path d="M343 680 Q322 621 383 587 T446 520 Q402 580 460 610 T508 680Z" fill="#d2bd93" opacity=".75"/>
+            <rect width="620" height="680" filter="url(#grain)" opacity=".12"/>
+          </svg>
+          <div class="art-stamp"><span>THE YEAR</span><strong>2026</strong><span>THAT MADE ME</span></div>
+          <span class="art-index">FIG. 01 &nbsp; / &nbsp; STILL BECOMING</span>
+        </div>
+        <div class="hero-side-label">A COLLECTION OF MOMENTS &nbsp; / &nbsp; 2026</div>
+      </section>
+
+      <div class="ticker" aria-hidden="true">
+        <span>THE MESSY MIDDLE</span><span>✳</span><span>THE LITTLE WINS</span><span>✳</span><span>THE GOOD STUFF</span><span>✳</span><span>THE LESSONS LEARNED</span><span>✳</span><span>ALL OF IT MATTERED</span><span>✳</span>
+      </div>
+
+      <section class="intro section-wrap">
+        <div class="section-label"><span>✳</span> A NOTE TO SELF</div>
+        <div>
+          <h2>It wasn’t about having it all figured out. <em>It was about showing up anyway.</em></h2>
+          <p>Here’s to a year of trying new things, finding beauty in the everyday, and learning that growth doesn’t always look the way you think it will.</p>
+        </div>
+        <span class="intro-star" aria-hidden="true">✳</span>
+      </section>
+
+      <section class="moments section-wrap" id="moments" aria-labelledby="moments-title">
+        <div class="moments-heading">
+          <div>
+            <div class="section-label"><span>✳</span> THE HIGHLIGHT REEL</div>
+            <h2 id="moments-title">Four chapters.<br><em>One unforgettable year.</em></h2>
+          </div>
+          <p>A few moments worth holding onto.<br>Pick a chapter to wander through.</p>
+        </div>
+        <div class="chapter-layout">
+          <div class="chapter-tabs" role="tablist" aria-label="Chapters of the year">
+            <button class="chapter-tab active" role="tab" id="tab-0" aria-controls="chapter-panel" aria-selected="true" data-chapter="0"><span>01</span><strong>The fresh start</strong><span>↗</span></button>
+            <button class="chapter-tab" role="tab" id="tab-1" aria-controls="chapter-panel" aria-selected="false" tabindex="-1" data-chapter="1"><span>02</span><strong>Finding my rhythm</strong><span>↗</span></button>
+            <button class="chapter-tab" role="tab" id="tab-2" aria-controls="chapter-panel" aria-selected="false" tabindex="-1" data-chapter="2"><span>03</span><strong>The beautiful detours</strong><span>↗</span></button>
+            <button class="chapter-tab" role="tab" id="tab-3" aria-controls="chapter-panel" aria-selected="false" tabindex="-1" data-chapter="3"><span>04</span><strong>Coming home to myself</strong><span>↗</span></button>
+          </div>
+          <article class="chapter-card" id="chapter-panel" role="tabpanel" aria-labelledby="tab-0" tabindex="0">
+            <div class="chapter-card-top"><span id="chapter-season">CHAPTER ONE / BEGINNINGS</span><span>✳</span></div>
+            <div class="chapter-illustration" aria-hidden="true"><span class="illustration-sun"></span><span class="illustration-hill hill-one"></span><span class="illustration-hill hill-two"></span><span class="illustration-spark">✦</span></div>
+            <div class="chapter-card-bottom">
+              <span id="chapter-number">01 / 04</span>
+              <div><h3 id="chapter-title">The fresh start</h3><p id="chapter-copy">A blank page, a deep breath, and the quiet courage to begin again. This year started with a promise to make room for what matters.</p></div>
+            </div>
+          </article>
+        </div>
+        <div class="print-chapters" id="print-chapters"></div>
+      </section>
+
+      <section class="closing">
+        <div class="closing-inner">
+          <span class="closing-spark" aria-hidden="true">✳</span>
+          <div class="section-label">A LITTLE REMINDER FOR THE ROAD</div>
+          <h2>Here’s to becoming,<br><em>over and over again.</em></h2>
+          <p>Thanks for being a little part of the story. The best is still unfolding.</p>
+          <div class="closing-actions">
+            <button class="button button-light" id="share-button" type="button">SHARE THIS STORY <span aria-hidden="true">↗</span></button>
+            <button class="button button-outline" id="print-button" type="button">SAVE AS PDF <span aria-hidden="true">↓</span></button>
+          </div>
+          <p class="share-status" id="share-status" role="status" aria-live="polite"></p>
+        </div>
+      </section>
+    </main>
+    <footer><a class="brand footer-brand" href="#top"><span class="brand-mark">✳</span><span>the becoming<br>project<span class="brand-period">.</span></span></a><span>MADE WITH A LITTLE HEART & A LOT OF HOPE</span><a href="#top">BACK TO TOP ↑</a></footer>
+  </body>
+</html>
