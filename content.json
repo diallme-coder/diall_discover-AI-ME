@@ -144,7 +144,7 @@
     "caption": "Customer app and driver app, from my project's demo data.",
     "github": "https://github.com/diallme-coder/rideshare",
     "githubLabel": "View the code on GitHub",
-    "live": "",
+    "live": "https://conakrygo-api.onrender.com/",
     "liveLabel": "Open the live app"
   },
   "meetboard": {
